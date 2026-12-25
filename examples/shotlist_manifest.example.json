@@ -1,0 +1,26 @@
+[
+  {
+    "id": "shot_01_wide_far_in",
+    "label": "01. Establishing Far-In (28mm)",
+    "text_zone": "LEFT 45%",
+    "lens_mm": 28,
+    "camera_loc": [2.15, 1.35, 1.55],
+    "camera_target": [-0.55, -0.35, 0.88]
+  },
+  {
+    "id": "shot_02_wide_hero_right",
+    "label": "02. Wide 3/4 Right (35mm)",
+    "text_zone": "LEFT 45%",
+    "lens_mm": 35,
+    "camera_loc": [1.65, 0.62, 1.36],
+    "camera_target": [-0.15, -0.22, 0.96]
+  },
+  {
+    "id": "shot_08_closeup_esc_watch",
+    "label": "08. Macro Esc Key & Watch (65mm)",
+    "text_zone": "RIGHT 45%",
+    "lens_mm": 65,
+    "camera_loc": [0.22, 0.45, 0.96],
+    "camera_target": [-0.18, -0.10, 0.78]
+  }
+]
