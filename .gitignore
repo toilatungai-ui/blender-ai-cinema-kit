@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+.DS_Store
+__pycache__/
+*.pyc
+*.MOV
+*.mov
+*.mp4
+*.wav
+*.m4a
+*.blend1
+node_modules/
+logs/
