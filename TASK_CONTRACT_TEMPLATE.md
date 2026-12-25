@@ -13,7 +13,7 @@
 ## 2. Đầu ra bắt buộc (Deliverables)
 1. **Checkpoint 1 (Chưa render):** `CUT_LIST_APPROVAL.md` (cắt khoảng lặng, nói vấp, lặp 2 lần) + `CHAPTER_TIMELINE.json`.
 2. **Video Trailer 16:9 (~40–45s):** `1920×1080`, 30fps, H.264 Rec.709, `−14 LUFS`, `TP ≤ −1.5 dBTP`.
-3. **Video Master 16:9 (< 15 phút):** áp dụng micro-crossfade `20ms` giữa các điểm cắt, xóa 100% tiếng `screen_record`, nhúng chapter markers MP4, xuất kèm file `.srt`.
+3. **Video Master 16:9 (< 15 phút):** áp dụng micro-crossfade `20ms` giữa các điểm cắt, xóa 100% tiếng `screen_record`, **bắt buộc trộn BGM ambient (ducking `−20 dB`, tắt trong đoạn demo có sẵn nhạc) + SFX chuyển chương/pop-up + hiệu ứng chuyển động/highlight thành phần**, nhúng chapter markers MP4, xuất kèm file `.srt`.
 4. **02 Mẫu Thumbnail 2K (2560×1440 JPG)** phục vụ A/B Test CTR.
 
 ## 3. Luật tiết kiệm hạn mức & Điều kiện dừng

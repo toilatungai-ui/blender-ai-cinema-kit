@@ -68,6 +68,7 @@ flowchart LR
 - **Website & Kho bài viết chuyên sâu về AI Systems:** [toilatung.com](https://toilatung.com) · [toilatung.com/blog](https://toilatung.com/blog)
 - **Bài viết liên quan:** [ChatGPT Skydive làm được gì? Tự điều khiển Mac & 3 tầng phanh OPC](https://toilatung.com/blog/chatgpt-skydive-lam-duoc-gi-dieu-khien-mac-va-3-tang-phanh-opc)
 - **Kênh YouTube thực chiến:** [@toilatungAI](https://youtube.com/@toilatungAI)
+  - Video hướng dẫn đầy đủ (12 phút): [Giao AI Agent Dựng Video 12 Phút: Blender + Higgsfield MCP + ChatGPT Codex Astra](https://youtu.be/ItnIdqzHvW0)
   - Video tiền đề (cách cài & chạy Higgsfield MCP): [Trong Phim Không Phải Tôi (Claude + Higgsfield MCP)](https://youtu.be/StV4H1ivAps)
 - **Trải nghiệm Higgsfield AI** *(Link giới thiệu ủng hộ kênh, không tăng chi phí của bạn)*: [higgsfield.ai](https://higgsfield.ai?fpr=tung-5a188c)
 - **Liên hệ hợp tác / Sponsor / Media Kit:** `toilatungai@gmail.com`

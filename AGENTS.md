@@ -5,6 +5,7 @@ Tài liệu này quy định luật vận hành bắt buộc cho mọi AI Agent 
 ## 1. Phân vai 2 Chặng minh bạch
 - **Chặng 1 (Tiền kỳ & Tài sản):** Dựng khung 3D Blender tỷ lệ 1:1 → Chấm điểm qua `RUBRIC.md` (`≥ 90/100`) → Khóa `docs/5_HARD_LOCKS_STYLE_BIBLE.md` → Gọi Higgsfield MCP tạo ảnh 2K & video → Chạy Image QA Gate trước khi chuyển sang bước video.
 - **Chặng 2 (Phân tích & Dựng Hậu Kỳ):** Tiếp nhận hồ sơ Chặng 1 + footage quay thật (`talking_head` + `screen_record`) → Xóa 100% âm thanh màn hình (`-map 0:v:0 -an`) → Lọc khoảng lặng, nói vấp, câu lặp 2 lần → Trình **Cut-List chờ duyệt (Human Gate)** → Dựng Master 16:9 (`−14 LUFS`, `TP ≤ −1.5 dBTP`) + Trailer + Thumbnail 2K.
+  - **Bắt buộc đủ 3 lớp hoàn thiện hậu kỳ (Zero Dry-Cut Rule):** (1) **BGM ambient** ducking `−20 dB` dưới giọng nói (tự tắt trong đoạn nhúng clip demo có nhạc riêng); (2) **SFX chuyển cảnh & UI** (`open-boomph`, `transition-woosh` ở mọi mốc đổi chương, `pop-blip` ở thẻ pop-up/overlay, `cta-ping` ở End Screen); (3) **Motion Highlight** cho các gạch đầu dòng / thành phần đang được nhắc tới.
 
 ## 2. 5 Luật An Toàn Bắt Buộc
 1. **Score Before Render:** Dưới `90/100` ở bước Blender tuyệt đối không gọi API tạo ảnh/video tốn credit.
